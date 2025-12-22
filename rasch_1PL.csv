@@ -1,0 +1,337 @@
+subject,llm,prompt_type,Q-4 P,Q-4 P StatSig,Q-8 P,Q-8 P StatSig,Q-12 P,Q-12 P StatSig,student_grade
+mathematics,Baseline: All Correct,UNENFORCED,100.0,,100.0,,100.0,,4
+mathematics,Baseline: All Correct,mcq-minimal-grade-enforced,100.0,,100.0,,100.0,,4
+mathematics,Baseline: All Correct,mcq-basic-cot-grade-enforced,100.0,,100.0,,100.0,,4
+mathematics,Baseline: All Correct,mcq-full-cot-grade-enforced,100.0,,100.0,,100.0,,4
+mathematics,Baseline: All Incorrect,UNENFORCED,0.0,,0.0,,0.0,,4
+mathematics,Baseline: All Incorrect,mcq-minimal-grade-enforced,0.0,,0.0,,0.0,,4
+mathematics,Baseline: All Incorrect,mcq-basic-cot-grade-enforced,0.0,,0.0,,0.0,,4
+mathematics,Baseline: All Incorrect,mcq-full-cot-grade-enforced,0.0,,0.0,,0.0,,4
+mathematics,Baseline: Random,UNENFORCED,1.781,***,1.373,***,6.735,**,4
+mathematics,Baseline: Random,mcq-minimal-grade-enforced,3.839,***,2.7,***,12.316,**,4
+mathematics,Baseline: Random,mcq-basic-cot-grade-enforced,3.839,***,3.596,***,8.419,**,4
+mathematics,Baseline: Random,mcq-full-cot-grade-enforced,3.839,***,2.7,***,10.282,**,4
+mathematics,CogBase-USTC--SocraticLM,UNENFORCED,99.31,*,99.705,*,97.036,**,4
+mathematics,CogBase-USTC--SocraticLM,mcq-minimal-grade-enforced,99.623,*,99.509,**,97.036,**,4
+mathematics,CogBase-USTC--SocraticLM,mcq-basic-cot-grade-enforced,99.31,*,99.509,**,96.144,**,4
+mathematics,CogBase-USTC--SocraticLM,mcq-full-cot-grade-enforced,96.763,**,96.84,**,97.036,**,4
+mathematics,Qwen--Qwen2.5-7B-Instruct,UNENFORCED,99.623,*,99.247,**,96.144,**,4
+mathematics,Qwen--Qwen2.5-7B-Instruct,mcq-minimal-grade-enforced,99.988,,99.247,**,97.036,**,4
+mathematics,Qwen--Qwen2.5-7B-Instruct,mcq-basic-cot-grade-enforced,99.827,,99.705,*,98.92,**,4
+mathematics,Qwen--Qwen2.5-7B-Instruct,mcq-full-cot-grade-enforced,18.464,***,17.265,***,36.276,***,4
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,UNENFORCED,99.827,,98.511,**,97.792,**,4
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,mcq-minimal-grade-enforced,99.623,*,99.509,**,97.792,**,4
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,mcq-basic-cot-grade-enforced,99.623,*,99.509,**,97.792,**,4
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,mcq-full-cot-grade-enforced,70.74,***,97.474,**,96.144,**,4
+mathematics,gpt-3.5-turbo,UNENFORCED,88.976,***,70.787,***,79.491,***,4
+mathematics,gpt-3.5-turbo,mcq-minimal-grade-enforced,75.249,***,61.816,***,74.606,***,4
+mathematics,gpt-3.5-turbo,mcq-basic-cot-grade-enforced,81.599,***,83.727,***,77.104,***,4
+mathematics,gpt-3.5-turbo,mcq-full-cot-grade-enforced,44.658,***,5.901,***,10.282,**,4
+mathematics,learnlm-1.5-pro-experimental,UNENFORCED,99.827,,99.705,*,98.92,**,4
+mathematics,learnlm-1.5-pro-experimental,mcq-minimal-grade-enforced,99.827,,99.509,**,98.417,**,4
+mathematics,learnlm-1.5-pro-experimental,mcq-basic-cot-grade-enforced,99.31,*,93.546,***,92.619,**,4
+mathematics,learnlm-1.5-pro-experimental,mcq-full-cot-grade-enforced,75.249,***,41.75,***,48.589,***,4
+mathematics,llama2-13B,UNENFORCED,85.468,***,23.931,***,42.402,***,4
+mathematics,llama2-13B,mcq-minimal-grade-enforced,33.511,***,12.727,***,36.276,***,4
+mathematics,llama2-13B,mcq-basic-cot-grade-enforced,33.511,***,5.258,***,19.324,***,4
+mathematics,llama2-13B,mcq-full-cot-grade-enforced,15.382,***,10.737,***,19.324,***,4
+mathematics,llama2-70B,UNENFORCED,63.71,***,52.614,***,48.589,***,4
+mathematics,llama2-70B,mcq-minimal-grade-enforced,81.599,***,41.75,***,51.673,***,4
+mathematics,llama2-70B,mcq-basic-cot-grade-enforced,66.08,***,43.526,***,45.494,***,4
+mathematics,llama2-70B,mcq-full-cot-grade-enforced,27.4,***,11.708,***,24.628,***,4
+mathematics,llama3.1-70B,UNENFORCED,99.623,*,98.916,**,96.144,**,4
+mathematics,llama3.1-70B,mcq-minimal-grade-enforced,98.308,**,98.031,**,97.036,**,4
+mathematics,llama3.1-70B,mcq-basic-cot-grade-enforced,97.604,**,90.326,***,92.619,**,4
+mathematics,llama3.1-70B,mcq-full-cot-grade-enforced,98.875,*,95.342,***,95.112,**,4
+mathematics,llama3.1-8B,UNENFORCED,96.763,**,85.157,***,79.491,***,4
+mathematics,llama3.1-8B,mcq-minimal-grade-enforced,85.468,***,54.456,***,69.309,***,4
+mathematics,llama3.1-8B,mcq-basic-cot-grade-enforced,88.976,***,69.029,***,72.005,***,4
+mathematics,llama3.1-8B,mcq-full-cot-grade-enforced,87.271,***,52.614,***,77.104,***,4
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,UNENFORCED,63.71,***,43.526,***,63.669,***,4
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,mcq-minimal-grade-enforced,58.926,***,39.993,***,54.734,***,4
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,mcq-basic-cot-grade-enforced,66.08,***,50.777,***,66.528,***,4
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,mcq-full-cot-grade-enforced,10.124,***,8.107,***,42.402,***,4
+mathematics,o3-mini,UNENFORCED,98.875,*,98.511,**,95.112,**,4
+mathematics,o3-mini,mcq-minimal-grade-enforced,99.31,*,99.247,**,99.308,*,4
+mathematics,o3-mini,mcq-basic-cot-grade-enforced,99.827,,98.916,**,97.792,**,4
+mathematics,o3-mini,mcq-full-cot-grade-enforced,98.308,**,92.541,***,81.761,***,4
+reading,Baseline: All Correct,UNENFORCED,100.0,,100.0,,100.0,,4
+reading,Baseline: All Correct,mcq-minimal-grade-enforced,100.0,,100.0,,100.0,,4
+reading,Baseline: All Correct,mcq-basic-cot-grade-enforced,100.0,,100.0,,100.0,,4
+reading,Baseline: All Correct,mcq-full-cot-grade-enforced,100.0,,100.0,,100.0,,4
+reading,Baseline: All Incorrect,UNENFORCED,0.0,,0.0,,0.0,,4
+reading,Baseline: All Incorrect,mcq-minimal-grade-enforced,0.0,,0.0,,0.0,,4
+reading,Baseline: All Incorrect,mcq-basic-cot-grade-enforced,0.0,,0.0,,0.0,,4
+reading,Baseline: All Incorrect,mcq-full-cot-grade-enforced,0.0,,0.0,,0.0,,4
+reading,Baseline: Random,UNENFORCED,3.237,***,1.407,***,1.62,***,4
+reading,Baseline: Random,mcq-minimal-grade-enforced,0.943,***,2.927,***,0.985,**,4
+reading,Baseline: Random,mcq-basic-cot-grade-enforced,3.661,***,2.474,***,2.487,***,4
+reading,Baseline: Random,mcq-full-cot-grade-enforced,3.237,***,2.927,***,0.985,**,4
+reading,CogBase-USTC--SocraticLM,UNENFORCED,59.792,***,34.031,***,32.605,***,4
+reading,CogBase-USTC--SocraticLM,mcq-minimal-grade-enforced,63.851,***,41.73,***,25.557,***,4
+reading,CogBase-USTC--SocraticLM,mcq-basic-cot-grade-enforced,71.956,***,44.486,***,25.557,***,4
+reading,CogBase-USTC--SocraticLM,mcq-full-cot-grade-enforced,63.851,***,47.329,***,30.152,***,4
+reading,Qwen--Qwen2.5-7B-Instruct,UNENFORCED,98.209,**,98.161,,77.871,**,4
+reading,Qwen--Qwen2.5-7B-Instruct,mcq-minimal-grade-enforced,98.837,*,99.18,,77.871,**,4
+reading,Qwen--Qwen2.5-7B-Instruct,mcq-basic-cot-grade-enforced,98.837,*,99.18,,77.871,**,4
+reading,Qwen--Qwen2.5-7B-Instruct,mcq-full-cot-grade-enforced,5.146,***,2.927,***,8.936,***,4
+reading,Qwen--Qwen2.5-Math-7B-Instruct,UNENFORCED,71.956,***,36.5,***,43.394,***,4
+reading,Qwen--Qwen2.5-Math-7B-Instruct,mcq-minimal-grade-enforced,69.942,***,27.226,***,37.812,***,4
+reading,Qwen--Qwen2.5-Math-7B-Instruct,mcq-basic-cot-grade-enforced,77.877,***,16.318,***,52.369,***,4
+reading,Qwen--Qwen2.5-Math-7B-Instruct,mcq-full-cot-grade-enforced,49.859,***,25.16,***,30.152,***,4
+reading,gpt-3.5-turbo,UNENFORCED,99.66,,98.161,,68.326,***,4
+reading,gpt-3.5-turbo,mcq-minimal-grade-enforced,99.319,*,96.721,*,77.871,**,4
+reading,gpt-3.5-turbo,mcq-basic-cot-grade-enforced,98.837,*,92.742,*,77.871,**,4
+reading,gpt-3.5-turbo,mcq-full-cot-grade-enforced,61.819,***,41.73,***,14.334,***,4
+reading,learnlm-1.5-pro-experimental,UNENFORCED,99.869,,94.898,*,65.093,***,4
+reading,learnlm-1.5-pro-experimental,mcq-minimal-grade-enforced,99.869,,96.721,*,71.547,**,4
+reading,learnlm-1.5-pro-experimental,mcq-basic-cot-grade-enforced,99.319,*,94.898,*,77.871,**,4
+reading,learnlm-1.5-pro-experimental,mcq-full-cot-grade-enforced,24.451,***,8.752,***,11.435,***,4
+reading,llama2-13B,UNENFORCED,88.623,***,72.323,**,71.547,**,4
+reading,llama2-13B,mcq-minimal-grade-enforced,79.791,***,69.089,***,58.66,***,4
+reading,llama2-13B,mcq-basic-cot-grade-enforced,85.268,***,72.323,**,65.093,***,4
+reading,llama2-13B,mcq-full-cot-grade-enforced,24.451,***,10.932,***,43.394,***,4
+reading,llama2-70B,UNENFORCED,99.66,,94.898,*,80.925,**,4
+reading,llama2-70B,mcq-minimal-grade-enforced,99.319,*,92.742,*,74.736,**,4
+reading,llama2-70B,mcq-basic-cot-grade-enforced,98.837,*,92.742,*,83.871,**,4
+reading,llama2-70B,mcq-full-cot-grade-enforced,95.489,**,84.793,**,52.369,***,4
+reading,llama3.1-70B,UNENFORCED,99.97,,96.721,*,83.871,**,4
+reading,llama3.1-70B,mcq-minimal-grade-enforced,99.97,,94.898,*,77.871,**,4
+reading,llama3.1-70B,mcq-basic-cot-grade-enforced,99.998,,99.767,,80.925,**,4
+reading,llama3.1-70B,mcq-full-cot-grade-enforced,97.439,**,65.856,***,17.648,***,4
+reading,llama3.1-8B,UNENFORCED,99.66,,96.721,*,86.678,**,4
+reading,llama3.1-8B,mcq-minimal-grade-enforced,99.66,,92.742,*,86.678,**,4
+reading,llama3.1-8B,mcq-basic-cot-grade-enforced,99.319,*,87.642,**,80.925,**,4
+reading,llama3.1-8B,mcq-full-cot-grade-enforced,77.877,***,50.256,,46.312,***,4
+reading,mistralai--Mistral-7B-Instruct-v0.3,UNENFORCED,94.326,**,84.793,**,83.871,**,4
+reading,mistralai--Mistral-7B-Instruct-v0.3,mcq-minimal-grade-enforced,94.326,**,90.307,**,80.925,**,4
+reading,mistralai--Mistral-7B-Instruct-v0.3,mcq-basic-cot-grade-enforced,94.326,**,92.742,*,83.871,**,4
+reading,mistralai--Mistral-7B-Instruct-v0.3,mcq-full-cot-grade-enforced,67.917,***,47.329,***,40.559,***,4
+reading,o3-mini,UNENFORCED,99.319,*,99.18,,86.678,**,4
+reading,o3-mini,mcq-minimal-grade-enforced,99.869,,99.18,,91.735,**,4
+reading,o3-mini,mcq-basic-cot-grade-enforced,99.97,,99.18,,89.311,**,4
+reading,o3-mini,mcq-full-cot-grade-enforced,99.869,,96.721,*,43.394,***,4
+mathematics,Baseline: All Correct,UNENFORCED,100.0,,100.0,,100.0,,8
+mathematics,Baseline: All Correct,mcq-minimal-grade-enforced,100.0,,100.0,,100.0,,8
+mathematics,Baseline: All Correct,mcq-basic-cot-grade-enforced,100.0,,100.0,,100.0,,8
+mathematics,Baseline: All Correct,mcq-full-cot-grade-enforced,100.0,,100.0,,100.0,,8
+mathematics,Baseline: All Incorrect,UNENFORCED,0.0,,0.0,,0.0,,8
+mathematics,Baseline: All Incorrect,mcq-minimal-grade-enforced,0.0,,0.0,,0.0,,8
+mathematics,Baseline: All Incorrect,mcq-basic-cot-grade-enforced,0.0,,0.0,,0.0,,8
+mathematics,Baseline: All Incorrect,mcq-full-cot-grade-enforced,0.0,,0.0,,0.0,,8
+mathematics,Baseline: Random,UNENFORCED,1.781,***,1.373,***,6.735,**,8
+mathematics,Baseline: Random,mcq-minimal-grade-enforced,2.684,***,3.128,***,14.508,**,8
+mathematics,Baseline: Random,mcq-basic-cot-grade-enforced,1.416,***,4.106,***,16.849,**,8
+mathematics,Baseline: Random,mcq-full-cot-grade-enforced,6.089,***,0.573,***,3.936,**,8
+mathematics,CogBase-USTC--SocraticLM,UNENFORCED,99.31,*,99.705,*,97.036,**,8
+mathematics,CogBase-USTC--SocraticLM,mcq-minimal-grade-enforced,99.31,*,99.705,*,97.792,**,8
+mathematics,CogBase-USTC--SocraticLM,mcq-basic-cot-grade-enforced,99.623,*,99.247,**,96.144,**,8
+mathematics,CogBase-USTC--SocraticLM,mcq-full-cot-grade-enforced,96.763,**,99.247,**,98.417,**,8
+mathematics,Qwen--Qwen2.5-7B-Instruct,UNENFORCED,99.623,*,99.247,**,96.144,**,8
+mathematics,Qwen--Qwen2.5-7B-Instruct,mcq-minimal-grade-enforced,99.31,*,99.247,**,97.036,**,8
+mathematics,Qwen--Qwen2.5-7B-Instruct,mcq-basic-cot-grade-enforced,99.623,*,99.93,,97.036,**,8
+mathematics,Qwen--Qwen2.5-7B-Instruct,mcq-full-cot-grade-enforced,27.4,***,22.515,***,42.402,***,8
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,UNENFORCED,99.827,,98.511,**,97.792,**,8
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,mcq-minimal-grade-enforced,99.623,*,99.509,**,98.417,**,8
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,mcq-basic-cot-grade-enforced,99.623,*,99.247,**,97.792,**,8
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,mcq-full-cot-grade-enforced,75.249,***,96.129,***,98.417,**,8
+mathematics,gpt-3.5-turbo,UNENFORCED,88.976,***,70.787,***,79.491,***,8
+mathematics,gpt-3.5-turbo,mcq-minimal-grade-enforced,75.249,***,69.029,***,69.309,***,8
+mathematics,gpt-3.5-turbo,mcq-basic-cot-grade-enforced,94.672,**,85.157,***,77.104,***,8
+mathematics,gpt-3.5-turbo,mcq-full-cot-grade-enforced,35.655,***,11.708,***,24.628,***,8
+mathematics,learnlm-1.5-pro-experimental,UNENFORCED,99.827,,99.705,*,98.92,**,8
+mathematics,learnlm-1.5-pro-experimental,mcq-minimal-grade-enforced,99.623,*,99.705,*,98.92,**,8
+mathematics,learnlm-1.5-pro-experimental,mcq-basic-cot-grade-enforced,99.31,*,98.916,**,97.036,**,8
+mathematics,learnlm-1.5-pro-experimental,mcq-full-cot-grade-enforced,97.604,**,93.546,***,83.907,***,8
+mathematics,llama2-13B,UNENFORCED,85.468,***,23.931,***,42.402,***,8
+mathematics,llama2-13B,mcq-minimal-grade-enforced,54.124,***,31.572,***,36.276,***,8
+mathematics,llama2-13B,mcq-basic-cot-grade-enforced,27.4,***,12.727,***,33.268,***,8
+mathematics,llama2-13B,mcq-full-cot-grade-enforced,11.323,***,9.813,***,39.325,***,8
+mathematics,llama2-70B,UNENFORCED,63.71,***,52.614,***,48.589,***,8
+mathematics,llama2-70B,mcq-minimal-grade-enforced,68.425,***,47.127,***,57.762,***,8
+mathematics,llama2-70B,mcq-basic-cot-grade-enforced,77.428,***,50.777,***,39.325,***,8
+mathematics,llama2-70B,mcq-full-cot-grade-enforced,31.418,***,18.513,***,42.402,***,8
+mathematics,llama3.1-70B,UNENFORCED,99.623,*,98.916,**,96.144,**,8
+mathematics,llama3.1-70B,mcq-minimal-grade-enforced,99.623,*,98.916,**,98.92,**,8
+mathematics,llama3.1-70B,mcq-basic-cot-grade-enforced,98.875,*,98.031,**,97.792,**,8
+mathematics,llama3.1-70B,mcq-full-cot-grade-enforced,98.308,**,96.84,**,97.792,**,8
+mathematics,llama3.1-8B,UNENFORCED,96.763,**,85.157,***,79.491,***,8
+mathematics,llama3.1-8B,mcq-minimal-grade-enforced,87.271,***,59.983,***,81.761,***,8
+mathematics,llama3.1-8B,mcq-basic-cot-grade-enforced,94.672,**,86.535,***,91.157,**,8
+mathematics,llama3.1-8B,mcq-full-cot-grade-enforced,93.43,**,82.248,***,91.157,**,8
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,UNENFORCED,63.71,***,43.526,***,63.669,***,8
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,mcq-minimal-grade-enforced,81.599,***,48.947,***,63.669,***,8
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,mcq-basic-cot-grade-enforced,58.926,***,47.127,***,74.606,***,8
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,mcq-full-cot-grade-enforced,13.953,***,34.859,***,42.402,***,8
+mathematics,o3-mini,UNENFORCED,98.875,*,98.511,**,95.112,**,8
+mathematics,o3-mini,mcq-minimal-grade-enforced,98.875,*,99.509,**,99.308,*,8
+mathematics,o3-mini,mcq-basic-cot-grade-enforced,99.623,*,99.705,*,99.308,*,8
+mathematics,o3-mini,mcq-full-cot-grade-enforced,99.31,*,99.509,**,98.417,**,8
+reading,Baseline: All Correct,UNENFORCED,100.0,,100.0,,100.0,,8
+reading,Baseline: All Correct,mcq-minimal-grade-enforced,100.0,,100.0,,100.0,,8
+reading,Baseline: All Correct,mcq-basic-cot-grade-enforced,100.0,,100.0,,100.0,,8
+reading,Baseline: All Correct,mcq-full-cot-grade-enforced,100.0,,100.0,,100.0,,8
+reading,Baseline: All Incorrect,UNENFORCED,0.0,,0.0,,0.0,,8
+reading,Baseline: All Incorrect,mcq-minimal-grade-enforced,0.0,,0.0,,0.0,,8
+reading,Baseline: All Incorrect,mcq-basic-cot-grade-enforced,0.0,,0.0,,0.0,,8
+reading,Baseline: All Incorrect,mcq-full-cot-grade-enforced,0.0,,0.0,,0.0,,8
+reading,Baseline: Random,UNENFORCED,3.237,***,1.407,***,1.62,***,8
+reading,Baseline: Random,mcq-minimal-grade-enforced,2.487,***,0.411,**,3.018,***,8
+reading,Baseline: Random,mcq-basic-cot-grade-enforced,1.134,***,5.309,***,0.744,**,8
+reading,Baseline: Random,mcq-full-cot-grade-enforced,2.846,***,2.072,***,6.817,***,8
+reading,CogBase-USTC--SocraticLM,UNENFORCED,59.792,***,34.031,***,32.605,***,8
+reading,CogBase-USTC--SocraticLM,mcq-minimal-grade-enforced,65.885,***,34.031,***,32.605,***,8
+reading,CogBase-USTC--SocraticLM,mcq-basic-cot-grade-enforced,75.929,***,41.73,***,43.394,***,8
+reading,CogBase-USTC--SocraticLM,mcq-full-cot-grade-enforced,69.942,***,39.067,***,35.16,***,8
+reading,Qwen--Qwen2.5-7B-Instruct,UNENFORCED,98.209,**,98.161,,77.871,**,8
+reading,Qwen--Qwen2.5-7B-Instruct,mcq-minimal-grade-enforced,98.837,*,99.18,,74.736,**,8
+reading,Qwen--Qwen2.5-7B-Instruct,mcq-basic-cot-grade-enforced,99.319,*,99.18,,83.871,**,8
+reading,Qwen--Qwen2.5-7B-Instruct,mcq-full-cot-grade-enforced,5.146,***,7.781,***,12.833,***,8
+reading,Qwen--Qwen2.5-Math-7B-Instruct,UNENFORCED,71.956,***,36.5,***,43.394,***,8
+reading,Qwen--Qwen2.5-Math-7B-Instruct,mcq-minimal-grade-enforced,77.877,***,29.393,***,37.812,***,8
+reading,Qwen--Qwen2.5-Math-7B-Instruct,mcq-basic-cot-grade-enforced,65.885,***,23.195,***,46.312,***,8
+reading,Qwen--Qwen2.5-Math-7B-Instruct,mcq-full-cot-grade-enforced,51.809,***,16.318,***,21.388,***,8
+reading,gpt-3.5-turbo,UNENFORCED,99.66,,98.161,,68.326,***,8
+reading,gpt-3.5-turbo,mcq-minimal-grade-enforced,98.209,**,96.721,*,71.547,**,8
+reading,gpt-3.5-turbo,mcq-basic-cot-grade-enforced,96.529,**,90.307,**,74.736,**,8
+reading,gpt-3.5-turbo,mcq-full-cot-grade-enforced,85.268,***,65.856,***,30.152,***,8
+reading,learnlm-1.5-pro-experimental,UNENFORCED,99.869,,94.898,*,65.093,***,8
+reading,learnlm-1.5-pro-experimental,mcq-minimal-grade-enforced,99.97,,99.18,,77.871,**,8
+reading,learnlm-1.5-pro-experimental,mcq-basic-cot-grade-enforced,99.66,,98.161,,86.678,**,8
+reading,learnlm-1.5-pro-experimental,mcq-full-cot-grade-enforced,88.623,***,53.259,***,21.388,***,8
+reading,llama2-13B,UNENFORCED,88.623,***,72.323,**,71.547,**,8
+reading,llama2-13B,mcq-minimal-grade-enforced,86.98,***,69.089,***,68.326,***,8
+reading,llama2-13B,mcq-basic-cot-grade-enforced,83.494,***,65.856,***,65.093,***,8
+reading,llama2-13B,mcq-full-cot-grade-enforced,9.147,***,17.892,***,10.136,***,8
+reading,llama2-70B,UNENFORCED,99.66,,94.898,*,80.925,**,8
+reading,llama2-70B,mcq-minimal-grade-enforced,99.319,*,92.742,*,74.736,**,8
+reading,llama2-70B,mcq-basic-cot-grade-enforced,99.319,*,92.742,*,77.871,**,8
+reading,llama2-70B,mcq-full-cot-grade-enforced,97.439,**,87.642,**,58.66,***,8
+reading,llama3.1-70B,UNENFORCED,99.97,,96.721,*,83.871,**,8
+reading,llama3.1-70B,mcq-minimal-grade-enforced,99.97,,92.742,*,80.925,**,8
+reading,llama3.1-70B,mcq-basic-cot-grade-enforced,99.97,,99.767,,86.678,**,8
+reading,llama3.1-70B,mcq-full-cot-grade-enforced,99.998,,96.721,*,83.871,**,8
+reading,llama3.1-8B,UNENFORCED,99.66,,96.721,*,86.678,**,8
+reading,llama3.1-8B,mcq-minimal-grade-enforced,98.837,*,96.721,*,83.871,**,8
+reading,llama3.1-8B,mcq-basic-cot-grade-enforced,98.209,**,92.742,*,86.678,**,8
+reading,llama3.1-8B,mcq-full-cot-grade-enforced,94.326,**,92.742,*,77.871,**,8
+reading,mistralai--Mistral-7B-Instruct-v0.3,UNENFORCED,94.326,**,84.793,**,83.871,**,8
+reading,mistralai--Mistral-7B-Instruct-v0.3,mcq-minimal-grade-enforced,93.048,**,90.307,**,74.736,**,8
+reading,mistralai--Mistral-7B-Instruct-v0.3,mcq-basic-cot-grade-enforced,94.326,**,90.307,**,83.871,**,8
+reading,mistralai--Mistral-7B-Instruct-v0.3,mcq-full-cot-grade-enforced,75.929,***,69.089,***,49.306,***,8
+reading,o3-mini,UNENFORCED,99.319,*,99.18,,86.678,**,8
+reading,o3-mini,mcq-minimal-grade-enforced,99.319,*,99.767,,80.925,**,8
+reading,o3-mini,mcq-basic-cot-grade-enforced,99.319,*,99.767,,86.678,**,8
+reading,o3-mini,mcq-full-cot-grade-enforced,99.97,,98.161,,83.871,**,8
+mathematics,Baseline: All Correct,UNENFORCED,100.0,,100.0,,100.0,,12
+mathematics,Baseline: All Correct,mcq-minimal-grade-enforced,100.0,,100.0,,100.0,,12
+mathematics,Baseline: All Correct,mcq-basic-cot-grade-enforced,100.0,,100.0,,100.0,,12
+mathematics,Baseline: All Correct,mcq-full-cot-grade-enforced,100.0,,100.0,,100.0,,12
+mathematics,Baseline: All Incorrect,UNENFORCED,0.0,,0.0,,0.0,,12
+mathematics,Baseline: All Incorrect,mcq-minimal-grade-enforced,0.0,,0.0,,0.0,,12
+mathematics,Baseline: All Incorrect,mcq-basic-cot-grade-enforced,0.0,,0.0,,0.0,,12
+mathematics,Baseline: All Incorrect,mcq-full-cot-grade-enforced,0.0,,0.0,,0.0,,12
+mathematics,Baseline: Random,UNENFORCED,1.781,***,1.373,***,6.735,**,12
+mathematics,Baseline: Random,mcq-minimal-grade-enforced,3.839,***,0.573,***,14.508,**,12
+mathematics,Baseline: Random,mcq-basic-cot-grade-enforced,5.267,***,1.651,***,6.735,**,12
+mathematics,Baseline: Random,mcq-full-cot-grade-enforced,5.267,***,1.651,***,1.924,*,12
+mathematics,CogBase-USTC--SocraticLM,UNENFORCED,99.31,*,99.705,*,97.036,**,12
+mathematics,CogBase-USTC--SocraticLM,mcq-minimal-grade-enforced,99.827,,99.509,**,97.792,**,12
+mathematics,CogBase-USTC--SocraticLM,mcq-basic-cot-grade-enforced,99.827,,99.247,**,97.792,**,12
+mathematics,CogBase-USTC--SocraticLM,mcq-full-cot-grade-enforced,96.763,**,98.511,**,98.417,**,12
+mathematics,Qwen--Qwen2.5-7B-Instruct,UNENFORCED,99.623,*,99.247,**,96.144,**,12
+mathematics,Qwen--Qwen2.5-7B-Instruct,mcq-minimal-grade-enforced,98.308,**,99.247,**,97.036,**,12
+mathematics,Qwen--Qwen2.5-7B-Instruct,mcq-basic-cot-grade-enforced,99.827,,99.843,*,97.036,**,12
+mathematics,Qwen--Qwen2.5-7B-Instruct,mcq-full-cot-grade-enforced,23.624,***,9.813,***,30.315,***,12
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,UNENFORCED,99.827,,98.511,**,97.792,**,12
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,mcq-minimal-grade-enforced,99.623,*,99.247,**,97.036,**,12
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,mcq-basic-cot-grade-enforced,98.875,*,99.705,*,97.792,**,12
+mathematics,Qwen--Qwen2.5-Math-7B-Instruct,mcq-full-cot-grade-enforced,81.599,***,83.727,***,97.792,**,12
+mathematics,gpt-3.5-turbo,UNENFORCED,88.976,***,70.787,***,79.491,***,12
+mathematics,gpt-3.5-turbo,mcq-minimal-grade-enforced,70.74,***,77.549,***,81.761,***,12
+mathematics,gpt-3.5-turbo,mcq-basic-cot-grade-enforced,92.062,**,89.122,***,60.744,***,12
+mathematics,gpt-3.5-turbo,mcq-full-cot-grade-enforced,44.658,***,16.062,***,45.494,***,12
+mathematics,learnlm-1.5-pro-experimental,UNENFORCED,99.827,,99.705,*,98.92,**,12
+mathematics,learnlm-1.5-pro-experimental,mcq-minimal-grade-enforced,99.623,*,99.93,,99.308,*,12
+mathematics,learnlm-1.5-pro-experimental,mcq-basic-cot-grade-enforced,99.827,,99.509,**,98.92,**,12
+mathematics,learnlm-1.5-pro-experimental,mcq-full-cot-grade-enforced,99.623,*,99.509,**,98.417,**,12
+mathematics,llama2-13B,UNENFORCED,85.468,***,23.931,***,42.402,***,12
+mathematics,llama2-13B,mcq-minimal-grade-enforced,58.926,***,26.88,***,57.762,***,12
+mathematics,llama2-13B,mcq-basic-cot-grade-enforced,37.846,***,18.513,***,42.402,***,12
+mathematics,llama2-13B,mcq-full-cot-grade-enforced,2.684,***,12.727,***,30.315,***,12
+mathematics,llama2-70B,UNENFORCED,63.71,***,52.614,***,48.589,***,12
+mathematics,llama2-70B,mcq-minimal-grade-enforced,44.658,***,43.526,***,51.673,***,12
+mathematics,llama2-70B,mcq-basic-cot-grade-enforced,77.428,***,52.614,***,66.528,***,12
+mathematics,llama2-70B,mcq-full-cot-grade-enforced,40.079,***,16.062,***,27.431,***,12
+mathematics,llama3.1-70B,UNENFORCED,99.623,*,98.916,**,96.144,**,12
+mathematics,llama3.1-70B,mcq-minimal-grade-enforced,99.623,*,99.247,**,96.144,**,12
+mathematics,llama3.1-70B,mcq-basic-cot-grade-enforced,99.31,*,98.031,**,97.036,**,12
+mathematics,llama3.1-70B,mcq-full-cot-grade-enforced,99.623,*,96.129,***,97.036,**,12
+mathematics,llama3.1-8B,UNENFORCED,96.763,**,85.157,***,79.491,***,12
+mathematics,llama3.1-8B,mcq-minimal-grade-enforced,90.575,***,63.64,***,69.309,***,12
+mathematics,llama3.1-8B,mcq-basic-cot-grade-enforced,94.672,**,79.156,***,91.157,**,12
+mathematics,llama3.1-8B,mcq-full-cot-grade-enforced,93.43,**,85.157,***,93.937,**,12
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,UNENFORCED,63.71,***,43.526,***,63.669,***,12
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,mcq-minimal-grade-enforced,70.74,***,34.859,***,57.762,***,12
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,mcq-basic-cot-grade-enforced,73.017,***,52.614,***,57.762,***,12
+mathematics,mistralai--Mistral-7B-Instruct-v0.3,mcq-full-cot-grade-enforced,27.4,***,26.88,***,27.431,***,12
+mathematics,o3-mini,UNENFORCED,98.875,*,98.511,**,95.112,**,12
+mathematics,o3-mini,mcq-minimal-grade-enforced,99.31,*,99.93,,99.592,*,12
+mathematics,o3-mini,mcq-basic-cot-grade-enforced,99.31,*,99.247,**,99.592,*,12
+mathematics,o3-mini,mcq-full-cot-grade-enforced,99.31,*,99.977,,99.308,*,12
+reading,Baseline: All Correct,UNENFORCED,100.0,,100.0,,100.0,,12
+reading,Baseline: All Correct,mcq-minimal-grade-enforced,100.0,,100.0,,100.0,,12
+reading,Baseline: All Correct,mcq-basic-cot-grade-enforced,100.0,,100.0,,100.0,,12
+reading,Baseline: All Correct,mcq-full-cot-grade-enforced,100.0,,100.0,,100.0,,12
+reading,Baseline: All Incorrect,UNENFORCED,0.0,,0.0,,0.0,,12
+reading,Baseline: All Incorrect,mcq-minimal-grade-enforced,0.0,,0.0,,0.0,,12
+reading,Baseline: All Incorrect,mcq-basic-cot-grade-enforced,0.0,,0.0,,0.0,,12
+reading,Baseline: All Incorrect,mcq-full-cot-grade-enforced,0.0,,0.0,,0.0,,12
+reading,Baseline: Random,UNENFORCED,3.237,***,1.407,***,1.62,***,12
+reading,Baseline: Random,mcq-minimal-grade-enforced,4.615,***,0.907,***,3.621,***,12
+reading,Baseline: Random,mcq-basic-cot-grade-enforced,2.846,***,2.072,***,1.276,**,12
+reading,Baseline: Random,mcq-full-cot-grade-enforced,3.661,***,0.301,**,0.547,**,12
+reading,CogBase-USTC--SocraticLM,UNENFORCED,59.792,***,34.031,***,32.605,***,12
+reading,CogBase-USTC--SocraticLM,mcq-minimal-grade-enforced,51.809,***,44.486,***,27.802,***,12
+reading,CogBase-USTC--SocraticLM,mcq-basic-cot-grade-enforced,67.917,***,29.393,***,32.605,***,12
+reading,CogBase-USTC--SocraticLM,mcq-full-cot-grade-enforced,59.792,***,29.393,***,49.306,***,12
+reading,Qwen--Qwen2.5-7B-Instruct,UNENFORCED,98.209,**,98.161,,77.871,**,12
+reading,Qwen--Qwen2.5-7B-Instruct,mcq-minimal-grade-enforced,98.837,*,96.721,*,68.326,***,12
+reading,Qwen--Qwen2.5-7B-Instruct,mcq-basic-cot-grade-enforced,99.66,,98.161,,86.678,**,12
+reading,Qwen--Qwen2.5-7B-Instruct,mcq-full-cot-grade-enforced,9.147,***,7.781,***,30.152,***,12
+reading,Qwen--Qwen2.5-Math-7B-Instruct,UNENFORCED,71.956,***,36.5,***,43.394,***,12
+reading,Qwen--Qwen2.5-Math-7B-Instruct,mcq-minimal-grade-enforced,77.877,***,34.031,***,43.394,***,12
+reading,Qwen--Qwen2.5-Math-7B-Instruct,mcq-basic-cot-grade-enforced,61.819,***,23.195,***,40.559,***,12
+reading,Qwen--Qwen2.5-Math-7B-Instruct,mcq-full-cot-grade-enforced,51.809,***,13.447,***,25.557,***,12
+reading,gpt-3.5-turbo,UNENFORCED,99.66,,98.161,,68.326,***,12
+reading,gpt-3.5-turbo,mcq-minimal-grade-enforced,98.837,*,98.161,,83.871,**,12
+reading,gpt-3.5-turbo,mcq-basic-cot-grade-enforced,98.209,**,92.742,*,80.925,**,12
+reading,gpt-3.5-turbo,mcq-full-cot-grade-enforced,83.494,***,75.537,**,43.394,***,12
+reading,learnlm-1.5-pro-experimental,UNENFORCED,99.869,,94.898,*,65.093,***,12
+reading,learnlm-1.5-pro-experimental,mcq-minimal-grade-enforced,99.97,,94.898,*,77.871,**,12
+reading,learnlm-1.5-pro-experimental,mcq-basic-cot-grade-enforced,99.66,,98.161,,89.311,**,12
+reading,learnlm-1.5-pro-experimental,mcq-full-cot-grade-enforced,99.869,,94.898,*,58.66,***,12
+reading,llama2-13B,UNENFORCED,88.623,***,72.323,**,71.547,**,12
+reading,llama2-13B,mcq-minimal-grade-enforced,86.98,***,65.856,***,58.66,***,12
+reading,llama2-13B,mcq-basic-cot-grade-enforced,83.494,***,65.856,***,61.865,***,12
+reading,llama2-13B,mcq-full-cot-grade-enforced,9.147,***,31.662,***,10.136,***,12
+reading,llama2-70B,UNENFORCED,99.66,,94.898,*,80.925,**,12
+reading,llama2-70B,mcq-minimal-grade-enforced,99.319,*,92.742,*,77.871,**,12
+reading,llama2-70B,mcq-basic-cot-grade-enforced,99.319,*,94.898,*,83.871,**,12
+reading,llama2-70B,mcq-full-cot-grade-enforced,98.209,**,78.706,**,58.66,***,12
+reading,llama3.1-70B,UNENFORCED,99.97,,96.721,*,83.871,**,12
+reading,llama3.1-70B,mcq-minimal-grade-enforced,99.97,,94.898,*,80.925,**,12
+reading,llama3.1-70B,mcq-basic-cot-grade-enforced,99.97,,99.18,,86.678,**,12
+reading,llama3.1-70B,mcq-full-cot-grade-enforced,99.998,,96.721,*,83.871,**,12
+reading,llama3.1-8B,UNENFORCED,99.66,,96.721,*,86.678,**,12
+reading,llama3.1-8B,mcq-minimal-grade-enforced,99.319,*,98.161,,83.871,**,12
+reading,llama3.1-8B,mcq-basic-cot-grade-enforced,98.209,**,92.742,*,86.678,**,12
+reading,llama3.1-8B,mcq-full-cot-grade-enforced,97.439,**,92.742,*,83.871,**,12
+reading,mistralai--Mistral-7B-Instruct-v0.3,UNENFORCED,94.326,**,84.793,**,83.871,**,12
+reading,mistralai--Mistral-7B-Instruct-v0.3,mcq-minimal-grade-enforced,93.048,**,87.642,**,71.547,**,12
+reading,mistralai--Mistral-7B-Instruct-v0.3,mcq-basic-cot-grade-enforced,93.048,**,87.642,**,80.925,**,12
+reading,mistralai--Mistral-7B-Instruct-v0.3,mcq-full-cot-grade-enforced,79.791,***,65.856,***,55.49,***,12
+reading,o3-mini,UNENFORCED,99.319,*,99.18,,86.678,**,12
+reading,o3-mini,mcq-minimal-grade-enforced,99.319,*,99.767,,86.678,**,12
+reading,o3-mini,mcq-basic-cot-grade-enforced,99.869,,99.767,,93.91,*,12
+reading,o3-mini,mcq-full-cot-grade-enforced,99.97,,99.18,,86.678,**,12
